@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <!-- Telugu -->
+  <channel site="" lang="te" xmltv_id="6TVTelugu.in@SD" site_id="">6 TV Telugu</channel>
+  <channel site="" lang="te" xmltv_id="9PlusNews.in@SD" site_id="">9 Plus News</channel>
+  <channel site="" lang="te" xmltv_id="10TV.in@SD" site_id="">10 TV</channel>
+  <channel site="" lang="te" xmltv_id="99TV.in@SD" site_id="">99TV</channel>
+  <channel site="" lang="te" xmltv_id="AasthaTelugu.in@SD" site_id="">Aastha Telugu</channel>
+  <channel site="" lang="te" xmltv_id="ABNAndhraJyoti.in@SD" site_id="">ABN Andhra Jyoti</channel>
+  <channel site="" lang="te" xmltv_id="AnjaliTV.in@SD" site_id="">Anjali TV</channel>
+  <channel site="" lang="te" xmltv_id="BhakthiTV.in@SD" site_id="">Bhakthi TV</channel>
+  <channel site="" lang="te" xmltv_id="BIGTV.in@SD" site_id="">BIG TV</channel>
+  <channel site="" lang="te" xmltv_id="BRKNews.in@SD" site_id="">BRK News</channel>
+  <channel site="" lang="te" xmltv_id="CalvaryTV.in@SD" site_id="">Calvary TV</channel>
+  <channel site="" lang="te" xmltv_id="ChhayaChitramTelugu.in@SD" site_id="">Chhaya Chitram Telugu</channel>
+  <channel site="" lang="te" xmltv_id="CVRHealth.in@SD" site_id="">CVR Health</channel>
+  <channel site="" lang="te" xmltv_id="CVRNews.in@SD" site_id="">CVR News</channel>
+  <channel site="" lang="te" xmltv_id="CVROMSpiritual.in@SD" site_id="">CVR OM Spiritual</channel>
+  <channel site="" lang="te" xmltv_id="DDSaptagiri.in@SD" site_id="">DD Saptagiri</channel>
+  <channel site="" lang="te" xmltv_id="DDSports.in@HD" site_id="">DD Sports HD</channel>
+  <channel site="" lang="te" xmltv_id="DDYadagiri.in@SD" site_id="">DD Yadagiri</channel>
+  <channel site="" lang="te" xmltv_id="DiscoveryChannel.in@SD" site_id="">Discovery Channel (India)</channel>
+  <channel site="" lang="te" xmltv_id="DiscoveryChannel.in@HD" site_id="">Discovery Channel (India) HD</channel>
+  <channel site="" lang="te" xmltv_id="DiscoveryKids.in@SD" site_id="">Discovery Kids</channel>
+  <channel site="" lang="te" xmltv_id="DivyavaniTV.in@SD" site_id="">Divyavani TV</channel>
+  <channel site="" lang="te" xmltv_id="ETVAndhraPradesh.in@SD" site_id="">ETV Andhra Pradesh</channel>
+  <channel site="" lang="te" xmltv_id="ETVBeats.in@HD" site_id="">ETV Beats</channel>
+  <channel site="" lang="te" xmltv_id="ETVCinema.in@SD" site_id="">ETV Cinema</channel>
+  <channel site="" lang="te" xmltv_id="ETVCinema.in@HD" site_id="">ETV Cinema HD</channel>
+  <channel site="" lang="te" xmltv_id="ETVComedy.in@HD" site_id="">ETV Comedy</channel>
+  <channel site="" lang="te" xmltv_id="ETVJosh.in@HD" site_id="">ETV Josh</channel>
+  <channel site="" lang="te" xmltv_id="ETVLife.in@SD" site_id="">ETV Life</channel>
+  <channel site="" lang="te" xmltv_id="ETVMusic.in@SD" site_id="">ETV Music</channel>
+  <channel site="" lang="te" xmltv_id="ETVNews.in@HD" site_id="">ETV News</channel>
+  <channel site="" lang="te" xmltv_id="ETVPlus.in@SD" site_id="">ETV Plus</channel>
+  <channel site="" lang="te" xmltv_id="ETVPlus.in@HD" site_id="">ETV Plus HD</channel>
+  <channel site="" lang="te" xmltv_id="ETVTelangana.in@SD" site_id="">ETV Telangana</channel>
+  <channel site="" lang="te" xmltv_id="ETVTelugu.in@HD" site_id="">ETV Telugu HD</channel>
+  <channel site="" lang="te" xmltv_id="HinduDharmam.in@SD" site_id="">Hindu Dharmam</channel>
+  <channel site="" lang="te" xmltv_id="HistoryTV18.in@HD" site_id="">History TV18 HD</channel>
+  <channel site="" lang="te" xmltv_id="HMTV.in@SD" site_id="">HMTV (India)</channel>
+  <channel site="" lang="te" xmltv_id="INews.in@SD" site_id="">INews</channel>
+  <channel site="" lang="te" xmltv_id="MahaaBhakti.in@SD" site_id="">Mahaa Bhakti</channel>
+  <channel site="" lang="te" xmltv_id="MahaaMax.in@SD" site_id="">Mahaa Max</channel>
+  <channel site="" lang="te" xmltv_id="MahaaNews.in@SD" site_id="">Mahaa News</channel>
+  <channel site="" lang="te" xmltv_id="MangoMobileTV.in@HD" site_id="">Mango Mobile TV</channel>
+  <channel site="" lang="te" xmltv_id="MetroTV.in@SD" site_id="">Metro TV (India)</channel>
+  <channel site="" lang="te" xmltv_id="MojoTV.in@SD" site_id="">Mojo TV</channel>
+  <channel site="" lang="te" xmltv_id="NireekshanaTV.in@SD" site_id="">Nireekshana TV</channel>
+  <channel site="" lang="te" xmltv_id="NTVTelugu.in@SD" site_id="">NTV Telugu</channel>
+  <channel site="" lang="te" xmltv_id="PMCTelugu.in@SD" site_id="">PMC Telugu</channel>
+  <channel site="" lang="te" xmltv_id="Prime9News.in@SD" site_id="">Prime9 News</channel>
+  <channel site="" lang="te" xmltv_id="RajMusixTelugu.in@SD" site_id="">Raj Musix Telugu</channel>
+  <channel site="" lang="te" xmltv_id="RajNewsTelugu.in@SD" site_id="">Raj News Telugu</channel>
+  <channel site="" lang="te" xmltv_id="SakshiTV.in@SD" site_id="">Sakshi TV</channel>
+  <channel site="" lang="te" xmltv_id="StarMaa.in@HD" site_id="">Star Maa HD</channel>
+  <channel site="" lang="te" xmltv_id="StarMaaMovies.in@HD" site_id="">Star Maa Movies HD</channel>
+  <channel site="" lang="te" xmltv_id="StudioOnePlus.in@SD" site_id="">Studio One +</channel>
+  <channel site="" lang="te" xmltv_id="StudioYuva.in@SD" site_id="">Studio Yuva</channel>
+  <channel site="" lang="te" xmltv_id="SubhavaarthaTV.in@SD" site_id="">Subhavaartha TV</channel>
+  <channel site="" lang="te" xmltv_id="SunGemini.in@SD" site_id="">Sun Gemini</channel>
+  <channel site="" lang="te" xmltv_id="SVBC.in@SD" site_id="">SVBC</channel>
+  <channel site="" lang="te" xmltv_id="TNews.in@SD" site_id="">T News</channel>
+  <channel site="" lang="te" xmltv_id="TeluguOne.in@HD" site_id="">Telugu One</channel>
+  <channel site="" lang="te" xmltv_id="TollyTV.in@HD" site_id="">Tolly TV</channel>
+  <channel site="" lang="te" xmltv_id="TV5News.in@SD" site_id="">TV5 News</channel>
+  <channel site="" lang="te" xmltv_id="TV9Telugu.in@SD" site_id="">TV9 Telugu</channel>
+  <channel site="" lang="te" xmltv_id="V6News.in@SD" site_id="">V6 News</channel>
+  <channel site="" lang="te" xmltv_id="VanithaTV.in@SD" site_id="">Vanitha TV</channel>
+  <channel site="" lang="te" xmltv_id="VissaTV.in@SD" site_id="">Vissa TV</channel>
+  <channel site="" lang="te" xmltv_id="YuppTVVeda.in@SD" site_id="">YuppTV Veda</channel>
+  <channel site="" lang="te" xmltv_id="ZeeTelugu.in@HD" site_id="">Zee Telugu HD</channel>
+  <channel site="" lang="te" xmltv_id="ZeeTeluguNews.in@SD" site_id="">Zee Telugu News</channel>
+  <!-- Sports -->
+  <channel site="" lang="en" xmltv_id="5Gold.il@SD" site_id="">5Gold</channel>
+  <channel site="" lang="en" xmltv_id="5Live.il@SD" site_id="">5Live</channel>
+  <channel site="" lang="en" xmltv_id="5Max.il@SD" site_id="">5Max</channel>
+  <channel site="" lang="en" xmltv_id="5Plus.il@SD" site_id="">5Plus</channel>
+  <channel site="" lang="en" xmltv_id="5Sport4K.il@SD" site_id="">5Sport 4K</channel>
+  <channel site="" lang="en" xmltv_id="5Sport.il@SD" site_id="">5Sport</channel>
+  <channel site="" lang="en" xmltv_id="5Stars.il@SD" site_id="">5Stars</channel>
+  <channel site="" lang="en" xmltv_id="30AGolfKingdom.us@SD" site_id="">30A Golf Kingdom</channel>
+  <channel site="" lang="en" xmltv_id="ASpor.tr@SD" site_id="">A Spor SD</channel>
+  <channel site="" lang="en" xmltv_id="ASports.pk@SD" site_id="">A Sports</channel>
+  <channel site="" lang="en" xmltv_id="ACCDigitalNetwork.us@SD" site_id="">ACC Digital Network</channel>
+  <channel site="" lang="en" xmltv_id="ACCNetwork.us@SD" site_id="">ACC Network</channel>
+  <channel site="" lang="en" xmltv_id="ACISportTV.it@SD" site_id="">ACI Sport TV SD</channel>
+  <channel site="" lang="en" xmltv_id="ACLCornholeTV.us@SD" site_id="">ACL Cornhole TV</channel>
+  <channel site="" lang="en" xmltv_id="Africa24Sport.fr@SD" site_id="">Africa 24 Sport</channel>
+  <channel site="" lang="en" xmltv_id="AlIraqiaSport.iq@SD" site_id="">Al Iraqia Sport</channel>
+  <channel site="" lang="en" xmltv_id="AlfaSport.cy@SD" site_id="">Alfa Sport</channel>
+  <channel site="" lang="en" xmltv_id="AmericanNinjaWarrior.us@SD" site_id="">American Ninja Warrior</channel>
+  <channel site="" lang="en" xmltv_id="AntenaPlayEvents.ro@SD" site_id="">AntenaPlay Events</channel>
+  <channel site="" lang="en" xmltv_id="AntenaSport.ro@SD" site_id="">AntenaSport</channel>
+  <channel site="" lang="en" xmltv_id="Arena4.hu@SD" site_id="">Arena4</channel>
+  <channel site="" lang="en" xmltv_id="ArenaSport1.sk@SD" site_id="">Arena Sport 1</channel>
+  <channel site="" lang="en" xmltv_id="ArenaSport1Premium.si@SD" site_id="">Arena Sport 1 Premium</channel>
+  <channel site="" lang="en" xmltv_id="ArenaSport2.sk@SD" site_id="">Arena Sport 2</channel>
+  <channel site="" lang="en" xmltv_id="ArenaSportPremiumM1.mk@SD" site_id="">Arena Sport Premium M1</channel>
+  <channel site="" lang="en" xmltv_id="ArenaSportPremiumM2.mk@SD" site_id="">Arena Sport Premium M2</channel>
+  <channel site="" lang="en" xmltv_id="ArenaSportPremiumM3.mk@SD" site_id="">Arena Sport Premium M3</channel>
+  <channel site="" lang="en" xmltv_id="Arryadia.ma@SD" site_id="">Arryadia</channel>
+  <channel site="" lang="en" xmltv_id="AS3SportTV.ve@SD" site_id="">AS3 Sport TV</channel>
+  <channel site="" lang="en" xmltv_id="AstrahanRuSport.ru@SD" site_id="">Astrahan.Ru Sport</channel>
+  <channel site="" lang="en" xmltv_id="ATGLive.se@SD" site_id="">ATG Live</channel>
+  <channel site="" lang="en" xmltv_id="AwapaSportsTV.sv@SD" site_id="">Awapa Sports TV</channel>
+  <channel site="" lang="en" xmltv_id="AztecaDeportesNetwork.mx@SD" site_id="">Azteca Deportes Network</channel>
+  <channel site="" lang="en" xmltv_id="BahrainSports1.bh@SD" site_id="">Bahrain Sports 1</channel>
+  <channel site="" lang="en" xmltv_id="BahrainSports2.bh@SD" site_id="">Bahrain Sports 2</channel>
+  <channel site="" lang="en" xmltv_id="BandSports.br@SD" site_id="">Band Sports</channel>
+  <channel site="" lang="en" xmltv_id="beINSports2.qa@France" site_id="">beIN Sports 2 France</channel>
+  <channel site="" lang="en" xmltv_id="beINSportsEnglish2.qa@SD" site_id="">beIN Sports English 2</channel>
+  <channel site="" lang="en" xmltv_id="beINSPORTSXTRA.us@SD" site_id="">beIN SPORTS XTRA</channel>
+  <channel site="" lang="en" xmltv_id="beINSPORTSXTRAenEspanol.us@SD" site_id="">beIN SPORTS XTRA en Espanol</channel>
+  <channel site="" lang="en" xmltv_id="BEKSports.us@West" site_id="">BEK Sports West</channel>
+  <channel site="" lang="en" xmltv_id="Belarus5.by@SD" site_id="">Belarus-5</channel>
+  <channel site="" lang="en" xmltv_id="Belarus5.by@Internet" site_id="">Belarus-5 Internet</channel>
+  <channel site="" lang="en" xmltv_id="BellatorMMA.us@SD" site_id="">Bellator MMA</channel>
+  <channel site="" lang="en" xmltv_id="BetisTV.es@SD" site_id="">Betis TV</channel>
+  <channel site="" lang="en" xmltv_id="BicolorPlus.pe@SD" site_id="">Bicolor+</channel>
+  <channel site="" lang="en" xmltv_id="BicolorPlusPremium2.pe@SD" site_id="">Bicolor+ Premium 2</channel>
+  <channel site="" lang="en" xmltv_id="BicolorPlusPremium3.pe@SD" site_id="">Bicolor+ Premium 3</channel>
+  <channel site="" lang="en" xmltv_id="BicolorPlusPremium.pe@SD" site_id="">Bicolor+ Premium</channel>
+  <channel site="" lang="en" xmltv_id="BigTenNetwork.us@SD" site_id="">Big Ten Network</channel>
+  <channel site="" lang="en" xmltv_id="BilliardTV.us@SD" site_id="">Billiard TV</channel>
+  <channel site="" lang="en" xmltv_id="BoksTV.ru@SD" site_id="">Boks TV</channel>
+  <channel site="" lang="en" xmltv_id="BrondbyTV.se@DK" site_id="">Brondby TV</channel>
+  <channel site="" lang="en" xmltv_id="CanalShowsport.ar@SD" site_id="">Canal Showsport</channel>
+  <channel site="" lang="en" xmltv_id="CanalPlusSport2SK.sk@SD" site_id="">Canal+ Sport 2 SK</channel>
+  <channel site="" lang="en" xmltv_id="CanalPlusSport3SK.sk@SD" site_id="">Canal+ Sport 3 SK</channel>
+  <channel site="" lang="en" xmltv_id="CanalPlusSport4SK.sk@SD" site_id="">Canal+ Sport 4 SK</channel>
+  <channel site="" lang="en" xmltv_id="CanalPlusSport5SK.sk@SD" site_id="">Canal+ Sport 5 SK</channel>
+  <channel site="" lang="en" xmltv_id="CanalPlusSport6SK.sk@SD" site_id="">Canal+ Sport 6 SK</channel>
+  <channel site="" lang="en" xmltv_id="CanalPlusSport7SK.sk@SD" site_id="">Canal+ Sport 7 SK</channel>
+  <channel site="" lang="en" xmltv_id="CanalPlusSport8SK.sk@SD" site_id="">Canal+ Sport 8 SK</channel>
+  <channel site="" lang="en" xmltv_id="CanalPlusSportSK.sk@SD" site_id="">Canal+ Sport SK</channel>
+  <channel site="" lang="en" xmltv_id="CBCSport.az@HD" site_id="">CBC Sport</channel>
+  <channel site="" lang="en" xmltv_id="CBSSportsGolazoNetwork.us@SD" site_id="">CBS Sports Golazo Network</channel>
+  <channel site="" lang="en" xmltv_id="CBSSportsHQ.us@SD" site_id="">CBS Sports HQ</channel>
+  <channel site="" lang="en" xmltv_id="CCTV5Plus.cn@SD" site_id="">CCTV-5+</channel>
+  <channel site="" lang="en" xmltv_id="CCTV16.cn@HD" site_id="">CCTV-16 HD</channel>
+  <channel site="" lang="en" xmltv_id="CCTVBilliards.cn@HD" site_id="">CCTV-Billiards</channel>
+  <channel site="" lang="en" xmltv_id="CCTVGolfTennis.cn@HD" site_id="">CCTV-Golf &amp; Tennis</channel>
+  <channel site="" lang="en" xmltv_id="CCTVStormFootball.cn@HD" site_id="">CCTV-Storm Football</channel>
+  <channel site="" lang="en" xmltv_id="CDNDeportes.do@SD" site_id="">CDN Deportes</channel>
+  <channel site="" lang="en" xmltv_id="ClaroSports.mx@SD" site_id="">Claro Sports</channel>
+  <channel site="" lang="en" xmltv_id="ClubTV.it@SD" site_id="">Club TV (Italy)</channel>
+  <channel site="" lang="en" xmltv_id="ColimdoTV.do@SD" site_id="">Colimdo TV</channel>
+  <channel site="" lang="en" xmltv_id="Combate.br@SD" site_id="">Combate</channel>
+  <channel site="" lang="en" xmltv_id="CricketGold.au@SD" site_id="">Cricket Gold</channel>
+  <channel site="" lang="en" xmltv_id="CRTV.cl@SD" site_id="">CRTV (Chile)</channel>
+  <channel site="" lang="en" xmltv_id="CRTVSportsandEntertainment.cm@SD" site_id="">CRTV Sports and Entertainment SD</channel>
+  <channel site="" lang="en" xmltv_id="CTSport.cz@SD" site_id="">CT Sport</channel>
+  <channel site="" lang="en" xmltv_id="DAZNCombat.uk@SD" site_id="">DAZN Combat</channel>
+  <channel site="" lang="en" xmltv_id="DAZNDartsxPlutoTV.de@DACH" site_id="">DAZN Darts x Pluto TV</channel>
+  <channel site="" lang="en" xmltv_id="DAZNHeldinnenxPlutoTV.de@DACH" site_id="">DAZN Heldinnen x Pluto TV</channel>
+  <channel site="" lang="en" xmltv_id="DDSports.in@SD" site_id="">DD Sports</channel>
+  <channel site="" lang="en" xmltv_id="DiemaSport.bg@SD" site_id="">Diema Sport</channel>
+  <channel site="" lang="en" xmltv_id="DigiSport1.ro@SD" site_id="">Digi Sport 1</channel>
+  <channel site="" lang="en" xmltv_id="DigiSport1.ro@HD" site_id="">Digi Sport 1 HD</channel>
+  <channel site="" lang="en" xmltv_id="DigiSport2.ro@SD" site_id="">Digi Sport 2</channel>
+  <channel site="" lang="en" xmltv_id="DigiSport2.ro@HD" site_id="">Digi Sport 2 HD</channel>
+  <channel site="" lang="en" xmltv_id="DigiSport3.ro@SD" site_id="">Digi Sport 3</channel>
+  <channel site="" lang="en" xmltv_id="DigiSport3.ro@HD" site_id="">Digi Sport 3 HD</channel>
+  <channel site="" lang="en" xmltv_id="DigiSport4.ro@SD" site_id="">Digi Sport 4</channel>
+  <channel site="" lang="en" xmltv_id="DongNaiTV2.vn@SD" site_id="">Dong Nai TV 2</channel>
+  <channel site="" lang="en" xmltv_id="DraftKingsNetwork.us@SD" site_id="">DraftKings Network</channel>
+  <channel site="" lang="en" xmltv_id="DSports.us@Panregional" site_id="">DSports</channel>
+  <channel site="" lang="en" xmltv_id="DSportsUruguayPremium.uy@SD" site_id="">DSports Uruguay Premium</channel>
+  <channel site="" lang="en" xmltv_id="DTPlay.bo@SD" site_id="">DT Play</channel>
+  <channel site="" lang="en" xmltv_id="EDGEsport.uk@SD" site_id="">EDGEsport</channel>
+  <channel site="" lang="en" xmltv_id="ElCanaldelFutbol.ec@SD" site_id="">El Canal del Futbol</channel>
+  <channel site="" lang="en" xmltv_id="ElHeddafTV.dz@SD" site_id="">El-Heddaf TV</channel>
+  <channel site="" lang="en" xmltv_id="Equidia.fr@SD" site_id="">Equidia</channel>
+  <channel site="" lang="en" xmltv_id="EQUtv.it@SD" site_id="">EQUtv</channel>
+  <channel site="" lang="en" xmltv_id="ESPN2.us@SD" site_id="">ESPN 2</channel>
+  <channel site="" lang="en" xmltv_id="ESPN2.us@HD" site_id="">ESPN 2 HD</channel>
+  <channel site="" lang="en" xmltv_id="ESPN2LatinAmerica.us@Argentina" site_id="">ESPN 2 Latin America Argentina</channel>
+  <channel site="" lang="en" xmltv_id="ESPN2LatinAmerica.us@Colombia" site_id="">ESPN 2 Latin America Colombia</channel>
+  <channel site="" lang="en" xmltv_id="ESPN3.br@SD" site_id="">ESPN 3</channel>
+  <channel site="" lang="en" xmltv_id="ESPN3LatinAmerica.us@South" site_id="">ESPN 3 Latin America</channel>
+  <channel site="" lang="en" xmltv_id="ESPN3LatinAmerica.us@Argentina" site_id="">ESPN 3 Latin America Argentina</channel>
+  <channel site="" lang="en" xmltv_id="ESPN4.br@SD" site_id="">ESPN 4</channel>
+  <channel site="" lang="en" xmltv_id="ESPN4LatinAmerica.us@South" site_id="">ESPN 4 Latin America</channel>
+  <channel site="" lang="en" xmltv_id="ESPN5LatinAmerica.us@South" site_id="">ESPN 5 Latin America</channel>
+  <channel site="" lang="en" xmltv_id="ESPN6LatinAmerica.us@SD" site_id="">ESPN 6 Latin America</channel>
+  <channel site="" lang="en" xmltv_id="ESPN8TheOcho.us@ESPN8TheOchoHD" site_id="">ESPN8: The Ocho</channel>
+  <channel site="" lang="en" xmltv_id="ESPN.br@SD" site_id="">ESPN (Brazil)</channel>
+  <channel site="" lang="en" xmltv_id="ESPN.us@SD" site_id="">ESPN (United States)</channel>
+  <channel site="" lang="en" xmltv_id="ESPN.us@HD" site_id="">ESPN (United States) HD</channel>
+  <channel site="" lang="en" xmltv_id="ESPNDeportes.us@SD" site_id="">ESPN Deportes</channel>
+  <channel site="" lang="en" xmltv_id="ESPNLatinAmerica.us@Argentina" site_id="">ESPN Latin America Argentina</channel>
+  <channel site="" lang="en" xmltv_id="ESPNLatinAmerica.us@Colombia" site_id="">ESPN Latin America Colombia</channel>
+  <channel site="" lang="en" xmltv_id="ESPNLatinAmerica.us@Mexico" site_id="">ESPN Latin America Mexico</channel>
+  <channel site="" lang="en" xmltv_id="ESPNPremium.ar@HD" site_id="">ESPN Premium HD</channel>
+  <channel site="" lang="en" xmltv_id="ESPNU.us@HD" site_id="">ESPNU HD</channel>
+  <channel site="" lang="en" xmltv_id="Esport3.es@SD" site_id="">Esport3</channel>
+  <channel site="" lang="en" xmltv_id="Esport3.es@Originals" site_id="">Esport3 Originals</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport1.fr@France" site_id="">Eurosport 1</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport1.fr@Bulgaria" site_id="">Eurosport 1 Bulgaria</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport1.fr@Czechia" site_id="">Eurosport 1 Czechia</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport1.fr@Germany" site_id="">Eurosport 1 Germany</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport1.fr@Hungary" site_id="">Eurosport 1 Hungary</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport1.fr@Italy" site_id="">Eurosport 1 Italy</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport1.fr@Portugal" site_id="">Eurosport 1 Portugal</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport1.fr@Romania" site_id="">Eurosport 1 Romania</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport1.fr@Russia" site_id="">Eurosport 1 Russia</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport1.fr@Turkiye" site_id="">Eurosport 1 Turkiye</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport1.fr@UK" site_id="">Eurosport 1 UK</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport2.fr@France" site_id="">Eurosport 2</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport2.fr@Bulgaria" site_id="">Eurosport 2 Bulgaria</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport2.fr@Czechia" site_id="">Eurosport 2 Czechia</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport2.fr@Hungary" site_id="">Eurosport 2 Hungary</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport2.fr@Italy" site_id="">Eurosport 2 Italy</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport2.fr@Portugal" site_id="">Eurosport 2 Portugal</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport2.fr@Romania" site_id="">Eurosport 2 Romania</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport2.fr@Russia" site_id="">Eurosport 2 Russia</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport2.fr@Turkiye" site_id="">Eurosport 2 Turkiye</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport2.fr@UK" site_id="">Eurosport 2 UK</channel>
+  <channel site="" lang="en" xmltv_id="Eurosport4KCzechia.cz@UHD" site_id="">Eurosport 4K Czechia</channel>
+  <channel site="" lang="en" xmltv_id="EurovisionSport.uk@Europe" site_id="">Eurovision Sport</channel>
+  <channel site="" lang="en" xmltv_id="ExtremeSportsChannel.ru@SD" site_id="">Extreme Sports Channel</channel>
+  <channel site="" lang="en" xmltv_id="F1Channel.ie@US" site_id="">F1 Channel</channel>
+  <channel site="" lang="en" xmltv_id="FastFunBox.nl@SD" site_id="">Fast&amp;FunBox</channel>
+  <channel site="" lang="en" xmltv_id="FBTV.tr@SD" site_id="">FB TV</channel>
+  <channel site="" lang="en" xmltv_id="FCKLovinderne.se@DK" site_id="">FCK Lovinderne</channel>
+  <channel site="" lang="en" xmltv_id="FIFAPlus.uk@English" site_id="">FIFA+</channel>
+  <channel site="" lang="en" xmltv_id="FIFAPlus.uk@French" site_id="">FIFA+ French</channel>
+  <channel site="" lang="en" xmltv_id="FIFAPlus.uk@German" site_id="">FIFA+ German</channel>
+  <channel site="" lang="en" xmltv_id="FIFAPlus.uk@HispanicAmerica" site_id="">FIFA+ Hispanic America</channel>
+  <channel site="" lang="en" xmltv_id="FIFAPlus.uk@Italy" site_id="">FIFA+ Italy</channel>
+  <channel site="" lang="en" xmltv_id="FIFAPlus.uk@Portuguese" site_id="">FIFA+ Portuguese</channel>
+  <channel site="" lang="en" xmltv_id="FIFAPlus.uk@Spain" site_id="">FIFA+ Spain</channel>
+  <channel site="" lang="en" xmltv_id="FIFAPlus.uk@UnitedStates" site_id="">FIFA+ United States</channel>
+  <channel site="" lang="en" xmltv_id="FIFAPlusWomen.uk@English" site_id="">FIFA+ Women</channel>
+  <channel site="" lang="en" xmltv_id="FightNetwork.ca@SD" site_id="">Fight Network</channel>
+  <channel site="" lang="en" xmltv_id="FightBox.nl@SD" site_id="">FightBox</channel>
+  <channel site="" lang="en" xmltv_id="FightBox.nl@HD" site_id="">FightBox HD</channel>
+  <channel site="" lang="en" xmltv_id="FightBox.nl@Poland" site_id="">FightBox Poland</channel>
+  <channel site="" lang="en" xmltv_id="FightBox.nl@Rossiya" site_id="">FightBox Rossiya</channel>
+  <channel site="" lang="en" xmltv_id="Fite.us@SD" site_id="">Fite</channel>
+  <channel site="" lang="en" xmltv_id="FloHockey.us@HD" site_id="">FloHockey</channel>
+  <channel site="" lang="en" xmltv_id="FloRacing.us@HD" site_id="">FloRacing</channel>
+  <channel site="" lang="en" xmltv_id="FONTV.ru@HD" site_id="">FON TV</channel>
+  <channel site="" lang="en" xmltv_id="FOX.mx@HD" site_id="">FOX</channel>
+  <channel site="" lang="en" xmltv_id="FOXCentral.mx@Costa" site_id="">FOX Central</channel>
+  <channel site="" lang="en" xmltv_id="FOXCentral.mx@Guatemala" site_id="">FOX Central Guatemala</channel>
+  <channel site="" lang="en" xmltv_id="FOXCentral.mx@Nicaragua" site_id="">FOX Central Nicaragua</channel>
+  <channel site="" lang="en" xmltv_id="FOXCentral.mx@Pamana" site_id="">FOX Central Pamana</channel>
+  <channel site="" lang="en" xmltv_id="FoxDeportes.us@SD" site_id="">Fox Deportes</channel>
+  <channel site="" lang="en" xmltv_id="FoxSports1.us@HD" site_id="">Fox Sports 1</channel>
+  <channel site="" lang="en" xmltv_id="FoxSports2.us@HD" site_id="">Fox Sports 2</channel>
+  <channel site="" lang="en" xmltv_id="FoxSports.ar@HD" site_id="">Fox Sports HD</channel>
+  <channel site="" lang="en" xmltv_id="FoxSportsNews.au@SD" site_id="">Fox Sports News</channel>
+  <channel site="" lang="en" xmltv_id="FTFSports.us@SD" site_id="">FTF Sports</channel>
+  <channel site="" lang="en" xmltv_id="FTV.bo@SD" site_id="">FTV (Bolivia)</channel>
+  <channel site="" lang="en" xmltv_id="FuboSportsNetwork.us@SD" site_id="">Fubo Sports Network</channel>
+  <channel site="" lang="en" xmltv_id="FuboSportsNetwork.us@HD" site_id="">Fubo Sports Network HD</channel>
+  <channel site="" lang="en" xmltv_id="FUELTV.pt@EMEA" site_id="">FUEL TV</channel>
+  <channel site="" lang="en" xmltv_id="FUELTV.pt@AU" site_id="">FUEL TV AU</channel>
+  <channel site="" lang="en" xmltv_id="FUELTV.pt@US" site_id="">FUEL TV US</channel>
+  <channel site="" lang="en" xmltv_id="Futbol.tj@SD" site_id="">Futbol</channel>
+  <channel site="" lang="en" xmltv_id="FUTV.cr@SD" site_id="">FUTV</channel>
+  <channel site="" lang="en" xmltv_id="GamePlus.ca@SD" site_id="">Game+</channel>
+  <channel site="" lang="en" xmltv_id="GloryKickboxing.us@Poland" site_id="">Glory Kickboxing Poland</channel>
+  <channel site="" lang="en" xmltv_id="GolfChannel.cz@SD" site_id="">Golf Channel (Czech Republic)</channel>
+  <channel site="" lang="en" xmltv_id="GolfChannel.us@SD" site_id="">Golf Channel (United States)</channel>
+  <channel site="" lang="en" xmltv_id="GolfChannelLatinAmerica.us@SD" site_id="">Golf Channel Latin America</channel>
+  <channel site="" lang="en" xmltv_id="HardKnocks.ca@SD" site_id="">Hard Knocks</channel>
+  <channel site="" lang="en" xmltv_id="HBCUGOSports.us@SD" site_id="">HBCU-GO Sports</channel>
+  <channel site="" lang="en" xmltv_id="HorseTV.it@SD" site_id="">Horse TV</channel>
+  <channel site="" lang="en" xmltv_id="HTSporTV.tr@SD" site_id="">HTSpor TV</channel>
+  <channel site="" lang="en" xmltv_id="HTVSports.vn@SD" site_id="">HTV Sports</channel>
+  <channel site="" lang="en" xmltv_id="InterTV.it@SD" site_id="">Inter TV (Italy)</channel>
+  <channel site="" lang="en" xmltv_id="InTrouble.nl@SD" site_id="">InTrouble</channel>
+  <channel site="" lang="en" xmltv_id="IRIB3.ir@SD" site_id="">IRIB 3</channel>
+  <channel site="" lang="en" xmltv_id="ITVDeportes.mx@SD" site_id="">ITV Deportes</channel>
+  <channel site="" lang="en" xmltv_id="JiangsuSportsLeisureChannel.cn@SD" site_id="">Jiangsu Sports &amp; Leisure Channel</channel>
+  <channel site="" lang="en" xmltv_id="JordanSport.jo@SD" site_id="">Jordan Sport</channel>
+  <channel site="" lang="en" xmltv_id="K19.at@SD" site_id="">K19</channel>
+  <channel site="" lang="en" xmltv_id="Kabaddi24x7.in@SD" site_id="">Kabaddi 24x7</channel>
+  <channel site="" lang="en" xmltv_id="KHL.ru@SD" site_id="">KHL</channel>
+  <channel site="" lang="en" xmltv_id="KozoomTV.fr@SD" site_id="">Kozoom TV</channel>
+  <channel site="" lang="en" xmltv_id="KSASports1.sa@SD" site_id="">KSA Sports 1</channel>
+  <channel site="" lang="en" xmltv_id="KSASports2.sa@SD" site_id="">KSA Sports 2</channel>
+  <channel site="" lang="en" xmltv_id="KSASports3.sa@SD" site_id="">KSA Sports 3</channel>
+  <channel site="" lang="en" xmltv_id="KSASports4.sa@SD" site_id="">KSA Sports 4</channel>
+  <channel site="" lang="en" xmltv_id="KTVSport.kw@SD" site_id="">KTV Sport</channel>
+  <channel site="" lang="en" xmltv_id="KTVSportPlus.kw@SD" site_id="">KTV Sport Plus</channel>
+  <channel site="" lang="en" xmltv_id="L1.pe@SD" site_id="">L1</channel>
+  <channel site="" lang="en" xmltv_id="L1Max.pe@SD" site_id="">L1 Max</channel>
+  <channel site="" lang="en" xmltv_id="LEquipe.fr@SD" site_id="">L'Equipe</channel>
+  <channel site="" lang="en" xmltv_id="LacrosseTV.us@SD" site_id="">Lacrosse TV</channel>
+  <channel site="" lang="en" xmltv_id="LazioStyleChannel.it@HD" site_id="">Lazio Style Channel HD</channel>
+  <channel site="" lang="en" xmltv_id="Loversenykozvetites.hu@SD" site_id="">Loverseny kozvetites</channel>
+  <channel site="" lang="en" xmltv_id="LRTPlius.lt@SD" site_id="">LRT Plius</channel>
+  <channel site="" lang="en" xmltv_id="M4Sport.hu@SD" site_id="">M4 Sport</channel>
+  <channel site="" lang="en" xmltv_id="MSports.pk@SD" site_id="">M Sports</channel>
+  <channel site="" lang="en" xmltv_id="MNetSport.mk@SD" site_id="">M-Net Sport</channel>
+  <channel site="" lang="en" xmltv_id="MadeinBOTV.it@SD" site_id="">MadeinBO TV</channel>
+  <channel site="" lang="en" xmltv_id="MaincastSport.ua@SD" site_id="">Maincast Sport</channel>
+  <channel site="" lang="en" xmltv_id="MarqueeSportsNetwork.us@SD" site_id="">Marquee Sports Network</channel>
+  <channel site="" lang="en" xmltv_id="Match4.hu@SD" site_id="">Match4</channel>
+  <channel site="" lang="en" xmltv_id="MatchArena.ru@SD" site_id="">Match! Arena</channel>
+  <channel site="" lang="en" xmltv_id="MatchBoets.ru@SD" site_id="">Match! Boets</channel>
+  <channel site="" lang="en" xmltv_id="MatchIgra.ru@SD" site_id="">Match! Igra</channel>
+  <channel site="" lang="en" xmltv_id="MatchPremier.ru@SD" site_id="">Match! Premier</channel>
+  <channel site="" lang="en" xmltv_id="MatchStrana.ru@SD" site_id="">Match! Strana</channel>
+  <channel site="" lang="en" xmltv_id="MatchUltra.ru@4K" site_id="">Match! Ultra</channel>
+  <channel site="" lang="en" xmltv_id="MaxSport1.bg@SD" site_id="">Max Sport 1</channel>
+  <channel site="" lang="en" xmltv_id="MaxSport2.bg@SD" site_id="">Max Sport 2</channel>
+  <channel site="" lang="en" xmltv_id="MaxSport3.bg@SD" site_id="">Max Sport 3</channel>
+  <channel site="" lang="en" xmltv_id="MaxSport4.bg@SD" site_id="">Max Sport 4</channel>
+  <channel site="" lang="en" xmltv_id="MEGOGOSport.ua@SD" site_id="">MEGOGO Sport</channel>
+  <channel site="" lang="en" xmltv_id="MeridianoTV.ve@SD" site_id="">Meridiano TV</channel>
+  <channel site="" lang="en" xmltv_id="MGGTV.fr@SD" site_id="">MGG TV</channel>
+  <channel site="" lang="en" xmltv_id="MilanTV.it@SD" site_id="">Milan TV</channel>
+  <channel site="" lang="en" xmltv_id="MLB.us@SD" site_id="">MLB</channel>
+  <channel site="" lang="en" xmltv_id="MMATV.us@SD" site_id="">MMA TV</channel>
+  <channel site="" lang="en" xmltv_id="MMATVcom.ru@SD" site_id="">MMA-TV.com</channel>
+  <channel site="" lang="en" xmltv_id="MNBSport.mn@SD" site_id="">MNB Sport</channel>
+  <channel site="" lang="en" xmltv_id="MonsterJam.us@SD" site_id="">Monster Jam</channel>
+  <channel site="" lang="en" xmltv_id="MonterricoTV.pe@SD" site_id="">Monterrico TV</channel>
+  <channel site="" lang="en" xmltv_id="MoreThanSportsTV.de@SD" site_id="">More Than Sports TV</channel>
+  <channel site="" lang="en" xmltv_id="MovistarDeportes.pe@SD" site_id="">Movistar Deportes</channel>
+  <channel site="" lang="en" xmltv_id="MpiraTV.mw@SD" site_id="">Mpira TV</channel>
+  <channel site="" lang="en" xmltv_id="MRTVSports.mm@SD" site_id="">MRTV Sports</channel>
+  <channel site="" lang="en" xmltv_id="MultivisionSports.gt@SD" site_id="">Multivision Sports</channel>
+  <channel site="" lang="en" xmltv_id="MUTV.uk@SD" site_id="">MUTV</channel>
+  <channel site="" lang="en" xmltv_id="NauticalChannel.it@SD" site_id="">Nautical Channel</channel>
+  <channel site="" lang="en" xmltv_id="NBAAntenaPlay.ro@SD" site_id="">NBA AntenaPlay</channel>
+  <channel site="" lang="en" xmltv_id="NBATV.us@SD" site_id="">NBA TV</channel>
+  <channel site="" lang="en" xmltv_id="NBCSportsNOW.us@SD" site_id="">NBC Sports NOW</channel>
+  <channel site="" lang="en" xmltv_id="NESN.us@SD" site_id="">NESN</channel>
+  <channel site="" lang="en" xmltv_id="NFLChannel.us@SD" site_id="">NFL Channel</channel>
+  <channel site="" lang="en" xmltv_id="NFLNetwork.us@SD" site_id="">NFL Network</channel>
+  <channel site="" lang="en" xmltv_id="NHLAntenaPlay.ro@SD" site_id="">NHL AntenaPlay</channel>
+  <channel site="" lang="en" xmltv_id="NHLNetwork.us@SD" site_id="">NHL Network</channel>
+  <channel site="" lang="en" xmltv_id="NHRATV.us@SD" site_id="">NHRA TV</channel>
+  <channel site="" lang="en" xmltv_id="OlympicChannel.es@SD" site_id="">Olympic Channel</channel>
+  <channel site="" lang="en" xmltv_id="OmanSportsTV.om@SD" site_id="">Oman Sports TV</channel>
+  <channel site="" lang="en" xmltv_id="ONSports.vn@HD" site_id="">ON Sports HD</channel>
+  <channel site="" lang="en" xmltv_id="ONSportsPlus.vn@SD" site_id="">ON Sports+</channel>
+  <channel site="" lang="en" xmltv_id="One2.il@SD" site_id="">One 2</channel>
+  <channel site="" lang="en" xmltv_id="OneGolf.pk@SD" site_id="">One Golf</channel>
+  <channel site="" lang="en" xmltv_id="ORFSportPlus.at@SD" site_id="">ORF Sport+</channel>
+  <channel site="" lang="en" xmltv_id="OvacionTV.pe@SD" site_id="">Ovacion TV</channel>
+  <channel site="" lang="en" xmltv_id="Overtime.us@SD" site_id="">Overtime</channel>
+  <channel site="" lang="en" xmltv_id="Pac12Insider.us@SD" site_id="">Pac-12 Insider</channel>
+  <channel site="" lang="en" xmltv_id="PBRRidePass.us@SD" site_id="">PBR RidePass</channel>
+  <channel site="" lang="en" xmltv_id="PersianaFight.fr@HD" site_id="">Persiana Fight</channel>
+  <channel site="" lang="en" xmltv_id="PFLMMA.us@SD" site_id="">PFL MMA</channel>
+  <channel site="" lang="en" xmltv_id="PGATour.us@SD" site_id="">PGA Tour</channel>
+  <channel site="" lang="en" xmltv_id="PickleballNow.in@SD" site_id="">Pickleball Now</channel>
+  <channel site="" lang="en" xmltv_id="PickleballTV.us@HD" site_id="">Pickleball TV</channel>
+  <channel site="" lang="en" xmltv_id="PKSports.pk@SD" site_id="">PK Sports</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVCompetition.us@SD" site_id="">Pluto TV Competition</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVDeportes.us@LatAm" site_id="">Pluto TV Deportes</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVESports.us@LatAm" site_id="">Pluto TV E-Sports</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVEsportes.us@BR" site_id="">Pluto TV Esportes</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVFishing.se@DK" site_id="">Pluto TV Fishing</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVHandboldHighlights.se@DK" site_id="">Pluto TV Handbold Highlights</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVHandboldLive.se@DK" site_id="">Pluto TV Handbold Live</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVHandbollHighlights.se@SE" site_id="">Pluto TV Handboll Highlights</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVHandbollLive.se@SE" site_id="">Pluto TV Handboll Live</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVSnooker900.se@SE" site_id="">Pluto TV Snooker 900 (Sweden)</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVSnooker900.se@DK" site_id="">Pluto TV Snooker 900 (Sweden) DK</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVSnooker900.se@NO" site_id="">Pluto TV Snooker 900 (Sweden) NO</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVSnooker900.us@CA" site_id="">Pluto TV Snooker 900 (United States)</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVSport.de@IT" site_id="">Pluto TV Sport (Germany)</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVSport.se@SE" site_id="">Pluto TV Sport (Sweden)</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVSport.se@DK" site_id="">Pluto TV Sport (Sweden) DK</channel>
+  <channel site="" lang="en" xmltv_id="PlutoTVSport.se@NO" site_id="">Pluto TV Sport (Sweden) NO</channel>
+  <channel site="" lang="en" xmltv_id="PokerGo.us@US" site_id="">PokerGo</channel>
+  <channel site="" lang="en" xmltv_id="PremierSports1.ie@SD" site_id="">Premier Sports 1</channel>
+  <channel site="" lang="en" xmltv_id="PremierSports2.ph@SD" site_id="">Premier Sports 2</channel>
+  <channel site="" lang="en" xmltv_id="PremierSports.ph@SD" site_id="">Premier Sports</channel>
+  <channel site="" lang="en" xmltv_id="PrimaSport1.ro@SD" site_id="">Prima Sport 1</channel>
+  <channel site="" lang="en" xmltv_id="PrimaSport2.ro@SD" site_id="">Prima Sport 2</channel>
+  <channel site="" lang="en" xmltv_id="PrimaSport3.ro@SD" site_id="">Prima Sport 3</channel>
+  <channel site="" lang="en" xmltv_id="PrimaSport4.ro@SD" site_id="">Prima Sport 4</channel>
+  <channel site="" lang="en" xmltv_id="PrimaSport5.ro@HD" site_id="">Prima Sport 5 HD</channel>
+  <channel site="" lang="en" xmltv_id="PrimaSportCzechia.cz@SD" site_id="">Prima Sport Czechia</channel>
+  <channel site="" lang="en" xmltv_id="Prime.sy@HD" site_id="">Prime (Syria)</channel>
+  <channel site="" lang="en" xmltv_id="PTVSports.pk@SD" site_id="">PTV Sports</channel>
+  <channel site="" lang="en" xmltv_id="QazSport.kz@SD" site_id="">QazSport</channel>
+  <channel site="" lang="en" xmltv_id="RACERInternational.pl@FAST" site_id="">RACER International</channel>
+  <channel site="" lang="en" xmltv_id="RacerNetwork.us@SD" site_id="">Racer Network</channel>
+  <channel site="" lang="en" xmltv_id="RacerSelect.us@SD" site_id="">Racer Select</channel>
+  <channel site="" lang="en" xmltv_id="RadioTurrialbaTVSports.cr@SD" site_id="">Radio Turrialba TV Sports</channel>
+  <channel site="" lang="en" xmltv_id="RadioTVSerieA.it@SD" site_id="">Radio TV Serie A</channel>
+  <channel site="" lang="en" xmltv_id="RallyTV.us@SD" site_id="">Rally TV</channel>
+  <channel site="" lang="en" xmltv_id="RealMadridTV.es@SD" site_id="">Real Madrid TV</channel>
+  <channel site="" lang="en" xmltv_id="RealMadridTVEnglish.es@SD" site_id="">Real Madrid TV English</channel>
+  <channel site="" lang="en" xmltv_id="RealMadridTVEnglish.es@HD" site_id="">Real Madrid TV English HD</channel>
+  <channel site="" lang="en" xmltv_id="RealitateaSportiva.ro@SD" site_id="">Realitatea Sportiva</channel>
+  <channel site="" lang="en" xmltv_id="RedBullTV.at@EUMENA" site_id="">Red Bull TV</channel>
+  <channel site="" lang="en" xmltv_id="RedBullTV.at@AU" site_id="">Red Bull TV AU</channel>
+  <channel site="" lang="en" xmltv_id="RedBullTV.at@BR" site_id="">Red Bull TV BR</channel>
+  <channel site="" lang="en" xmltv_id="RedBullTV.at@DE" site_id="">Red Bull TV DE</channel>
+  <channel site="" lang="en" xmltv_id="RedBullTV.at@ES" site_id="">Red Bull TV ES</channel>
+  <channel site="" lang="en" xmltv_id="RedBullTV.at@SD" site_id="">Red Bull TV SD</channel>
+  <channel site="" lang="en" xmltv_id="RedBullTV.at@UK" site_id="">Red Bull TV UK</channel>
+  <channel site="" lang="en" xmltv_id="RedBullTV.at@US" site_id="">Red Bull TV US</channel>
+  <channel site="" lang="en" xmltv_id="REVNAction.us@SD" site_id="">REV'N Action</channel>
+  <channel site="" lang="en" xmltv_id="RightNowTV.us@SD" site_id="">Right Now TV</channel>
+  <channel site="" lang="en" xmltv_id="RTSHSport.al@SD" site_id="">RTSH Sport</channel>
+  <channel site="" lang="en" xmltv_id="RussianExtreme.ru@SD" site_id="">Russian Extreme</channel>
+  <channel site="" lang="en" xmltv_id="SanMarinoRTVSport.sm@SD" site_id="">San Marino RTV Sport</channel>
+  <channel site="" lang="en" xmltv_id="SECNetwork.us@SD" site_id="">SEC Network</channel>
+  <channel site="" lang="en" xmltv_id="SetantaSports3.ge@SD" site_id="">Setanta Sports 3</channel>
+  <channel site="" lang="en" xmltv_id="SetantaSportsPlusGeorgia.ge@SD" site_id="">Setanta Sports+ Georgia</channel>
+  <channel site="" lang="en" xmltv_id="ShandongTVSportsChannel.cn@SD" site_id="">Shandong TV Sports Channel</channel>
+  <channel site="" lang="en" xmltv_id="SharjahSports.ae@SD" site_id="">Sharjah Sports</channel>
+  <channel site="" lang="en" xmltv_id="SkyRacing1.au@SD" site_id="">Sky Racing 1</channel>
+  <channel site="" lang="en" xmltv_id="SkyRacing2.au@SD" site_id="">Sky Racing 2</channel>
+  <channel site="" lang="en" xmltv_id="SkySportF1.de@SD" site_id="">Sky Sport F1</channel>
+  <channel site="" lang="en" xmltv_id="SkySportGolf.de@SD" site_id="">Sky Sport Golf</channel>
+  <channel site="" lang="en" xmltv_id="SkySportMix.de@SD" site_id="">Sky Sport Mix</channel>
+  <channel site="" lang="en" xmltv_id="SkySportNews.de@SD" site_id="">Sky Sport News</channel>
+  <channel site="" lang="en" xmltv_id="SkySportTennis.de@SD" site_id="">Sky Sport Tennis</channel>
+  <channel site="" lang="en" xmltv_id="SkySportTopEvent.de@SD" site_id="">Sky Sport Top Event</channel>
+  <channel site="" lang="en" xmltv_id="SkySports2.mx@SD" site_id="">Sky Sports 2</channel>
+  <channel site="" lang="en" xmltv_id="SkySportsMainEvent.uk@SD" site_id="">Sky Sports Main Event</channel>
+  <channel site="" lang="en" xmltv_id="SlopesTV.us@SD" site_id="">Slopes TV</channel>
+  <channel site="" lang="en" xmltv_id="SOSKanalPlus.rs@SD" site_id="">SOS Kanal Plus</channel>
+  <channel site="" lang="en" xmltv_id="Spiler1.hu@SD" site_id="">Spiler 1</channel>
+  <channel site="" lang="en" xmltv_id="Spiler2.hu@SD" site_id="">Spiler 2</channel>
+  <channel site="" lang="en" xmltv_id="Sport1.cz@SD" site_id="">Sport1 (Czech Republic)</channel>
+  <channel site="" lang="en" xmltv_id="Sport1.cz@HD" site_id="">Sport1 (Czech Republic) HD</channel>
+  <channel site="" lang="en" xmltv_id="Sport1.de@SD" site_id="">Sport1 (Germany)</channel>
+  <channel site="" lang="en" xmltv_id="Sport1.hu@SD" site_id="">Sport 1 (Hungary)</channel>
+  <channel site="" lang="en" xmltv_id="Sport1.sk@HD" site_id="">Sport 1 (Slovakia)</channel>
+  <channel site="" lang="en" xmltv_id="Sport2.cz@SD" site_id="">Sport2</channel>
+  <channel site="" lang="en" xmltv_id="Sport2.cz@HD" site_id="">Sport2 HD</channel>
+  <channel site="" lang="en" xmltv_id="Sport2.hu@SD" site_id="">Sport 2 (Hungary)</channel>
+  <channel site="" lang="en" xmltv_id="Sport2.sk@HD" site_id="">Sport 2 (Slovakia)</channel>
+  <channel site="" lang="en" xmltv_id="Sport.kg@SD" site_id="">Sport (Kyrgyzstan)</channel>
+  <channel site="" lang="en" xmltv_id="Sport.sk@SD" site_id="">Sport (Slovakia)</channel>
+  <channel site="" lang="en" xmltv_id="SportExtra.ro@SD" site_id="">Sport Extra</channel>
+  <channel site="" lang="en" xmltv_id="SportTotalFM.ro@SD" site_id="">Sport Total FM</channel>
+  <channel site="" lang="en" xmltv_id="SportTV6.pt@SD" site_id="">Sport TV6</channel>
+  <channel site="" lang="en" xmltv_id="SportTV7.pt@SD" site_id="">Sport TV7</channel>
+  <channel site="" lang="en" xmltv_id="SportTV.by@SD" site_id="">Sport TV</channel>
+  <channel site="" lang="en" xmltv_id="Sportitalia24.it@SD" site_id="">Sportitalia 24</channel>
+  <channel site="" lang="en" xmltv_id="Sportitalia.it@SD" site_id="">Sportitalia</channel>
+  <channel site="" lang="en" xmltv_id="SportitaliaMotori.it@SD" site_id="">Sportitalia Motori</channel>
+  <channel site="" lang="en" xmltv_id="SportitaliaSolocalcio.it@SD" site_id="">Sportitalia Solocalcio</channel>
+  <channel site="" lang="en" xmltv_id="Sportivnyy.ru@SD" site_id="">Sportivnyy</channel>
+  <channel site="" lang="en" xmltv_id="SportsFirstTV.us@SD" site_id="">Sports First TV</channel>
+  <channel site="" lang="en" xmltv_id="SportsTelevision.kp@HD" site_id="">Sports Television</channel>
+  <channel site="" lang="en" xmltv_id="SportsGrid.us@SD" site_id="">SportsGrid</channel>
+  <channel site="" lang="en" xmltv_id="SportsMaxNews.ve@SD" site_id="">SportsMax News</channel>
+  <channel site="" lang="en" xmltv_id="SporTV2.br@SD" site_id="">SporTV 2</channel>
+  <channel site="" lang="en" xmltv_id="SporTV3.br@SD" site_id="">SporTV 3</channel>
+  <channel site="" lang="en" xmltv_id="SqalaTV.pe@SD" site_id="">Sqala TV</channel>
+  <channel site="" lang="en" xmltv_id="Stadium.us@SD" site_id="">Stadium</channel>
+  <channel site="" lang="en" xmltv_id="StarSportsKhel.in@SD" site_id="">Star Sports Khel</channel>
+  <channel site="" lang="en" xmltv_id="StartTriumf.ru@SD" site_id="">Start Triumf</channel>
+  <channel site="" lang="en" xmltv_id="Strongman.us@Germany" site_id="">Strongman</channel>
+  <channel site="" lang="en" xmltv_id="Strongman.us@UK" site_id="">Strongman UK</channel>
+  <channel site="" lang="en" xmltv_id="StrongmanChampionsLeague.uk@SD" site_id="">Strongman Champions League</channel>
+  <channel site="" lang="en" xmltv_id="SuperTennis.it@SD" site_id="">SuperTennis</channel>
+  <channel site="" lang="en" xmltv_id="SuspilneSport.ua@SD" site_id="">Suspilne. Sport</channel>
+  <channel site="" lang="en" xmltv_id="SwerveCombat.us@SD" site_id="">Swerve Combat</channel>
+  <channel site="" lang="en" xmltv_id="SwerveSports.us@SD" site_id="">Swerve Sports</channel>
+  <channel site="" lang="en" xmltv_id="TSports7.th@SD" site_id="">T Sports 7</channel>
+  <channel site="" lang="en" xmltv_id="TSports.bd@SD" site_id="">T Sports</channel>
+  <channel site="" lang="en" xmltv_id="TalentTV.lk@HD" site_id="">Talent TV</channel>
+  <channel site="" lang="en" xmltv_id="talkSPORT.uk@SD" site_id="">talkSPORT</channel>
+  <channel site="" lang="en" xmltv_id="TAPSports.ph@SD" site_id="">TAP Sports</channel>
+  <channel site="" lang="en" xmltv_id="TDMas2.cr@SD" site_id="">TD Mas 2</channel>
+  <channel site="" lang="en" xmltv_id="TDMSports.mo@SD" site_id="">TDM Sports</channel>
+  <channel site="" lang="en" xmltv_id="Teledeporte.es@SD" site_id="">Teledeporte</channel>
+  <channel site="" lang="en" xmltv_id="TenSportsPakistan.pk@SD" site_id="">Ten Sports Pakistan</channel>
+  <channel site="" lang="en" xmltv_id="TennisChannel2.us@SD" site_id="">Tennis Channel 2</channel>
+  <channel site="" lang="en" xmltv_id="TennisChannel.us@SD" site_id="">Tennis Channel</channel>
+  <channel site="" lang="en" xmltv_id="TennisChannel.us@Plus2" site_id="">Tennis Channel +2</channel>
+  <channel site="" lang="en" xmltv_id="TheCowboyChannelCanada.ca@SD" site_id="">The Cowboy Channel Canada</channel>
+  <channel site="" lang="en" xmltv_id="TigoSports.bo@SD" site_id="">Tigo Sports (Bolivia)</channel>
+  <channel site="" lang="en" xmltv_id="TigoSports.hn@SD" site_id="">Tigo Sports (Honduras)</channel>
+  <channel site="" lang="en" xmltv_id="TigoSportsPlus.py@SD" site_id="">Tigo Sports+</channel>
+  <channel site="" lang="en" xmltv_id="TivibuSpor.tr@SD" site_id="">Tivibu Spor</channel>
+  <channel site="" lang="en" xmltv_id="TJKTV2.tr@SD" site_id="">TJK TV 2</channel>
+  <channel site="" lang="en" xmltv_id="TJKTV.tr@SD" site_id="">TJK TV</channel>
+  <channel site="" lang="en" xmltv_id="TNTSports.cl@SD" site_id="">TNT Sports</channel>
+  <channel site="" lang="en" xmltv_id="TNTSportsPremium.cl@ArgentinaHD" site_id="">TNT Sports Premium ArgentinaHD</channel>
+  <channel site="" lang="en" xmltv_id="TNTSportsPremium.cl@HD" site_id="">TNT Sports Premium HD</channel>
+  <channel site="" lang="en" xmltv_id="TourSpotTV.do@HD" site_id="">Tour Spot TV</channel>
+  <channel site="" lang="en" xmltv_id="TRSport.it@SD" site_id="">TR Sport</channel>
+  <channel site="" lang="en" xmltv_id="TraceSportStars.fr@HD" site_id="">Trace Sport Stars</channel>
+  <channel site="" lang="en" xmltv_id="TraceSportStars.fr@SD" site_id="">Trace Sport Stars SD</channel>
+  <channel site="" lang="en" xmltv_id="TRTSpor.tr@SD" site_id="">TRT Spor</channel>
+  <channel site="" lang="en" xmltv_id="TRTSporYildiz.tr@SD" site_id="">TRT Spor Yildiz</channel>
+  <channel site="" lang="en" xmltv_id="TSNTheOcho.ca@SD" site_id="">TSN The Ocho</channel>
+  <channel site="" lang="en" xmltv_id="TUDN.mx@SD" site_id="">TUDN (Mexico)</channel>
+  <channel site="" lang="en" xmltv_id="TUDN.us@SD" site_id="">TUDN (United States)</channel>
+  <channel site="" lang="en" xmltv_id="TurfMovil.cl@SD" site_id="">Turf Movil</channel>
+  <channel site="" lang="en" xmltv_id="TurkmenistanSport.tm@SD" site_id="">Turkmenistan Sport</channel>
+  <channel site="" lang="en" xmltv_id="TVCuatro43.mx@SD" site_id="">TV Cuatro 4.3</channel>
+  <channel site="" lang="en" xmltv_id="TVMaticFight.br@SD" site_id="">TVMatic Fight</channel>
+  <channel site="" lang="en" xmltv_id="TVMsportPlus.mt@SD" site_id="">TVMsport+</channel>
+  <channel site="" lang="en" xmltv_id="TVPSport.pl@SD" site_id="">TVP Sport</channel>
+  <channel site="" lang="en" xmltv_id="TVRSport.ro@SD" site_id="">TVR Sport</channel>
+  <channel site="" lang="en" xmltv_id="TVRISport.id@SD" site_id="">TVRI Sport</channel>
+  <channel site="" lang="en" xmltv_id="TVSBowlingNetwork.us@SD" site_id="">TVS Bowling Network</channel>
+  <channel site="" lang="en" xmltv_id="TVSBoxing.us@SD" site_id="">TVS Boxing</channel>
+  <channel site="" lang="en" xmltv_id="TVSClassicSports.us@SD" site_id="">TVS Classic Sports</channel>
+  <channel site="" lang="en" xmltv_id="TVSSports.us@SD" site_id="">TVS Sports</channel>
+  <channel site="" lang="en" xmltv_id="TVSSportsBureau.us@SD" site_id="">TVS Sports Bureau</channel>
+  <channel site="" lang="en" xmltv_id="TVSTurbo.us@SD" site_id="">TVS Turbo</channel>
+  <channel site="" lang="en" xmltv_id="TVSWomenSports.us@SD" site_id="">TVS Women Sports</channel>
+  <channel site="" lang="en" xmltv_id="TyCSports.ar@SD" site_id="">TyC Sports</channel>
+  <channel site="" lang="en" xmltv_id="TyCSportsUSA.ar@SD" site_id="">TyC Sports USA</channel>
+  <channel site="" lang="en" xmltv_id="Unbeaten.us@SD" site_id="">Unbeaten</channel>
+  <channel site="" lang="en" xmltv_id="UPLTV.ua@SD" site_id="">UPL.TV</channel>
+  <channel site="" lang="en" xmltv_id="USANetwork.us@East" site_id="">USA Network</channel>
+  <channel site="" lang="en" xmltv_id="VarzeshTV.ir@SD" site_id="">Varzesh TV</channel>
+  <channel site="" lang="en" xmltv_id="VideolandSports.tw@SD" site_id="">Videoland Sports</channel>
+  <channel site="" lang="en" xmltv_id="VinhLongTV4.vn@SD" site_id="">Vinh Long TV 4</channel>
+  <channel site="" lang="en" xmltv_id="VinxTV.es@SD" site_id="">Vinx TV</channel>
+  <channel site="" lang="en" xmltv_id="VitalDrive.ru@HD" site_id="">Vital Drive</channel>
+  <channel site="" lang="en" xmltv_id="Volleyball.ru@SD" site_id="">Volleyball</channel>
+  <channel site="" lang="en" xmltv_id="VTV6.vn@HD" site_id="">VTV6</channel>
+  <channel site="" lang="en" xmltv_id="VTVPlus.uy@SD" site_id="">VTV Plus</channel>
+  <channel site="" lang="en" xmltv_id="WSport.za@SD" site_id="">W-Sport</channel>
+  <channel site="" lang="en" xmltv_id="WAPATV42.pr@HD" site_id="">WAPA-TV 4.2</channel>
+  <channel site="" lang="en" xmltv_id="Willow.us@SD" site_id="">Willow</channel>
+  <channel site="" lang="en" xmltv_id="WillowSports.us@SD" site_id="">Willow Sports</channel>
+  <channel site="" lang="en" xmltv_id="WinSports.co@SD" site_id="">Win Sports</channel>
+  <channel site="" lang="en" xmltv_id="WinPlusFutbol.co@SD" site_id="">Win+ Futbol</channel>
+  <channel site="" lang="en" xmltv_id="WorldofFreesports.de@SD" site_id="">World of Freesports</channel>
+  <channel site="" lang="en" xmltv_id="WorldPokerTour.us@US" site_id="">World Poker Tour</channel>
+  <channel site="" lang="en" xmltv_id="WorldPokerTour.us@Germany" site_id="">World Poker Tour Germany</channel>
+  <channel site="" lang="en" xmltv_id="WorldPokerTour.us@Poland" site_id="">World Poker Tour Poland</channel>
+  <channel site="" lang="en" xmltv_id="WorldPokerTour.us@UK" site_id="">World Poker Tour UK</channel>
+  <channel site="" lang="en" xmltv_id="XFCTV.us@SD" site_id="">XFC TV</channel>
+  <channel site="" lang="en" xmltv_id="Xsports.br@SD" site_id="">Xsports</channel>
+  <channel site="" lang="en" xmltv_id="YES.mv@SD" site_id="">YES</channel>
+  <channel site="" lang="en" xmltv_id="YesNetwork.us@SD" site_id="">Yes Network</channel>
+</channels>
